@@ -1,0 +1,17 @@
+mercadinho-sao-jose-mvp/
+├── docs/
+│   ├── requisitos-e-arquitetura.md
+│   ├── validacao-comunidade.md
+│   └── prototipo/
+│       ├── tela-1-painel-inicial.png
+│       ├── tela-2-novo-lancamento.png
+│       └── tela-3-extrato-resultados.png
+├── src/
+│   └── main/
+│       ├── java/br/com/mercadinhosaojose/
+│       └── resources/
+│           ├── application.properties
+│           └── templates/
+├── .gitignore
+├── pom.xml
+└── README.m
